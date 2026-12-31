@@ -1,0 +1,28 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS / Temp
+.DS_Store
+Thumbs.db
+*.log
+
+# Large intermediate audio/raw video files
+ad/*.wav
+ad/ad_raw.mp4
