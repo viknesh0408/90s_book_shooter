@@ -82,7 +82,11 @@ class MainActivity : ComponentActivity() {
                 var showSettings by remember { mutableStateOf(false) }
                 var showOnlineLobby by remember { mutableStateOf(false) }
                 var serverUrl by remember {
-                    mutableStateOf(prefs.getString("relay_url", "http://192.168.1.10:3000").orEmpty())
+                    mutableStateOf(
+                        prefs.getString("relay_url", "https://book-shooter-relay.fly.dev")
+                            .orEmpty()
+                            .ifBlank { "https://book-shooter-relay.fly.dev" }
+                    )
                 }
                 var onlineSession by remember { mutableStateOf<OnlineSession?>(null) }
                 var matchId by remember { mutableStateOf(0) }
